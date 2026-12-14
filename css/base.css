@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+button,
+a,
+img {
+    cursor: pointer;
+}
+
+
+section {
+    padding: 100px 0;
+}
+
+#hero {
+    padding: 148px 0;
+}
+
+footer {
+    padding: 80px 0;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1905px;
+    padding: 0 50px;
+}
+
+img:hover {
+    opacity: 0.8;
+}
